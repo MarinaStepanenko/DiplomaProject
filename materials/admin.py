@@ -1,12 +1,16 @@
 from django.contrib import admin
-from .models import Course, Material, Question, Answer
+
+from .models import Answer, Course, Material, Question
+
 
 class AnswerInline(admin.TabularInline):
     model = Answer
     extra = 4
 
+
 class QuestionAdmin(admin.ModelAdmin):
     inlines = [AnswerInline]
+
 
 admin.site.register(Course)
 admin.site.register(Material)
