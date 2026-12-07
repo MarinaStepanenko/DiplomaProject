@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: diploma-project
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/docs/
+    envVars:
+      - key: SECRET_KEY
+        generateValue: true
+      - key: DEBUG
+        value: "False"
+      - key: ALLOWED_HOSTS
+        value: ".onrender.com"
+      - key: DB_SSL
+        value: "True"
+      - key: DATABASE_URL
+        fromDatabase:
+          name: diploma-db
+          property: connectionString
+
+databases:
+  - name: diploma-db
+    plan: free
+    databaseName: diploma
+    user: diploma

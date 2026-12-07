@@ -1,0 +1,10 @@
+.git
+.gitignore
+.idea
+__pycache__
+*.pyc
+*.pyo
+.env
+db.sqlite3
+staticfiles
+README.md
