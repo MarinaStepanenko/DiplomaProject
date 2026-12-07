@@ -4,10 +4,10 @@
 
 ## 🌐 Живая демонстрация
 
-- Swagger: <https://diploma-project.onrender.com/api/docs/>
-- API: <https://diploma-project.onrender.com/api/>
+- Swagger: <http://81.26.181.29:8001/api/docs/>
+- API: <http://81.26.181.29:8001/api/>
 
-> Бесплатный тариф хостинга засыпает при простое — первый запрос может занять до 30 секунд.
+> Демо развёрнуто на виртуальной машине: Ubuntu, Docker, PostgreSQL, Gunicorn.
 
 ## 🛠 Стек технологий
 
